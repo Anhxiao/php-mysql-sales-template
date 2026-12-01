@@ -438,8 +438,8 @@ require_once '/var/www/src/includes/frontend/navbar.php';
 
                 <ul
                     class="pagination
-                           justify-content-center
-                           flex-wrap"
+                        justify-content-center
+                        flex-wrap"
                 >
 
                     <?php
